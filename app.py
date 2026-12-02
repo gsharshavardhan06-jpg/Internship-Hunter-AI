@@ -18,6 +18,7 @@ from services.database import (
 )
 from agents.github_agent import analyze_github
 from agents.scam_detector_agent import detect_scam_risk
+from services.database import CLOUD_MODE
 st.set_page_config(
     page_title="Internship Hunter AI",
     page_icon="🎯",
@@ -1193,7 +1194,12 @@ elif page == "Resume & Cover Letter":
 elif page == "Application Tracker":
 
     st.title("📋 Application Tracker")
-
+    if CLOUD_MODE:
+        st.info(
+            "Cloud demo mode: Your application records "
+            "are private to this session and may disappear "
+            "when you refresh or close the website."
+        )
     st.write(
         "Save internships and manage your "
         "application journey."
