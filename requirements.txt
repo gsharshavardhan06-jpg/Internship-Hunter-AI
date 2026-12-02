@@ -1,0 +1,10 @@
+streamlit
+google-genai
+langgraph
+langchain-core
+python-dotenv
+requests
+pymupdf
+pandas
+pydantic
+beautifulsoup4
